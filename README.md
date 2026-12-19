@@ -1,3 +1,15 @@
+> [!IMPORTANT]
+> **Development of `afni-io` has moved to [AFNI Labs](https://github.com/pmolfese/afni-labs).**
+>
+> See the [current source and documentation](https://github.com/pmolfese/afni-labs/tree/main/crates/afni-io) and [report bugs or request features](https://github.com/pmolfese/afni-labs/issues) there. This repository preserves the standalone project's history.
+>
+> To use the current crate, add this dependency to your `Cargo.toml`.
+>
+> ```toml
+> [dependencies]
+> afni-io = { git = "https://github.com/pmolfese/afni-labs" }
+> ```
+
 # afni-io
 
 Native Rust readers and writers for the file formats used by
